@@ -1,0 +1,17 @@
+import ContactListItem from './ContactListItem'
+
+const ContactList = ({ contacts, onDelete }) => (
+  <ul>
+    {contacts.map(({ id, name, number }) => (
+      <ContactListItem
+        key={id}
+        id={id}
+        name={name}
+        number={number}
+        onDelete={onDelete}
+      />
+    ))}
+  </ul>
+)
+
+export default ContactList
